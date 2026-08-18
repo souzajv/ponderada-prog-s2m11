@@ -9,6 +9,8 @@ Revisado adversarialmente em ponderada-s03-revisao-adversarial.md (mesmo espíri
 docs/sprint-1/revisao_adversarial.md do grupo). Seis achados confirmados foram aplicados abaixo;
 cinco foram levantados e descartados com justificativa registrada só no arquivo de revisão.
 -->
+## Obsevação: 
+### Utilizei o Claude no modo cowork, onde o mesmo não possibilita o compartilhamento da conversa. Dito isso, fiz o arquivo [conversa-com-o-claude.md](conversa-com-o-claude.md) onde nele coloquei os prints da conversa que tive com ele para elaborar a atividade
 
 # Ponderada — Modelagem Dimensional Avançada: Bridge Table, Junk Dimension e SCD
 
